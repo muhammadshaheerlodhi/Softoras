@@ -1,6 +1,6 @@
 import dynamic from 'next/dynamic'
 import Hero from '@/components/home/hero'
-import ServiceCardLink from '@/components/ui/service-card-link'
+import HangingServices from '@/components/home/hanging-services'
 import FinalCta from '@/components/home/final-cta'
 import ProductSpotlight from '@/components/home/product-spotlight'
 import ProcessTimeline from '@/components/home/process-timeline'
@@ -35,7 +35,7 @@ export default function Home() {
     <>
       <Hero />
 
-      <section className="band band-mist section-y">
+      <section className="band band-mist section-y services-hang-section">
         <div className="wrap">
           <SectionHeader
             kicker="What We Build"
@@ -43,10 +43,8 @@ export default function Home() {
             description="Softoras combines engineering, automation and product thinking to create digital systems that solve real business problems. We do not just build websites. We build SaaS products, ERP systems, CRM ecosystems, AI agents, automation, custom software, and cloud infrastructure."
           />
           <p className="mission-line mt-4">{MISSION}</p>
-          <div className="card-grid-3 mt-10">
-            {services.map((item) => (
-              <ServiceCardLink key={item.slug} item={item} />
-            ))}
+          <div className="mt-10">
+            <HangingServices services={services} />
           </div>
         </div>
       </section>
