@@ -16,8 +16,9 @@ export default function Logo({ className = '', compact = false }: LogoProps) {
         height={476}
         className="logo-img"
         quality={100}
-        sizes="(max-width: 768px) 160px, 200px"
+        sizes="(max-width: 768px) 140px, 175px"
         priority
+        style={{ width: 'auto' }}
       />
     </Link>
   )

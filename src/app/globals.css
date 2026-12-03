@@ -1517,9 +1517,10 @@ html.dark .process-row {
 
 .site-footer-brand .logo-img,
 .site-footer-brand .logo-link-compact .logo-img {
-  height: 4.25rem;
-  max-width: min(100%, 15.5rem);
+  height: 3.7rem;
+  max-width: min(100%, 13.55rem);
   width: auto;
+  aspect-ratio: 640 / 476;
   object-fit: contain;
   object-position: left center;
 }
@@ -2368,9 +2369,10 @@ footer a:hover {
 
 .logo-img {
   display: block;
-  height: 3.5rem;
+  height: 3.05rem;
   width: auto;
-  max-width: min(48vw, 12.5rem);
+  max-width: min(48vw, 10.9rem);
+  aspect-ratio: 640 / 476;
   object-fit: contain;
   object-position: left center;
   image-rendering: auto;
@@ -2381,17 +2383,17 @@ footer a:hover {
 }
 
 .logo-link-compact .logo-img {
-  height: 3.15rem;
-  max-width: 11.5rem;
+  height: 2.75rem;
+  max-width: 10.05rem;
 }
 
 @media (min-width: 768px) {
-  .logo-img { height: 4.35rem; max-width: 15.5rem; }
-  .logo-link-compact .logo-img { height: 3.5rem; max-width: 12.75rem; }
+  .logo-img { height: 3.8rem; max-width: 13.55rem; }
+  .logo-link-compact .logo-img { height: 3.05rem; max-width: 11.15rem; }
   .site-footer-brand .logo-img,
   .site-footer-brand .logo-link-compact .logo-img {
-    height: 4.5rem;
-    max-width: min(100%, 16.5rem);
+    height: 3.95rem;
+    max-width: min(100%, 14.45rem);
   }
 }
 
@@ -2400,12 +2402,12 @@ footer a:hover {
     --section-y: clamp(1.7rem, 3.2vh, 2.65rem);
   }
 
-  .logo-img { height: 4.15rem; max-width: 15rem; }
-  .logo-link-compact .logo-img { height: 3.5rem; max-width: 12.75rem; }
+  .logo-img { height: 3.65rem; max-width: 13.1rem; }
+  .logo-link-compact .logo-img { height: 3.05rem; max-width: 11.15rem; }
   .site-footer-brand .logo-img,
   .site-footer-brand .logo-link-compact .logo-img {
-    height: 4.75rem;
-    max-width: min(100%, 17.5rem);
+    height: 4.15rem;
+    max-width: min(100%, 15.3rem);
   }
 
   .display {
@@ -3472,19 +3474,19 @@ body.nav-menu-lock {
   }
 
   .logo-img {
-    height: 3.25rem;
-    max-width: 11.5rem;
+    height: 2.85rem;
+    max-width: 10rem;
   }
 
   .logo-link-compact .logo-img {
-    height: 2.9rem;
-    max-width: 10.5rem;
+    height: 2.55rem;
+    max-width: 9.2rem;
   }
 
   .site-footer-brand .logo-img,
   .site-footer-brand .logo-link-compact .logo-img {
-    height: 3.65rem;
-    max-width: min(100%, 13.5rem);
+    height: 3.2rem;
+    max-width: min(100%, 11.8rem);
   }
 
   .site-footer-grid {
@@ -3658,8 +3660,8 @@ body.logo-splash-lock {
   position: relative;
   display: grid;
   place-items: center;
-  width: min(88vw, 22rem);
-  aspect-ratio: 640 / 476;
+  width: min(80vw, 20.5rem);
+  aspect-ratio: 1 / 1;
 }
 
 .logo-splash-lines {
@@ -3683,26 +3685,36 @@ body.logo-splash-lock {
 
 .logo-splash-ring {
   position: absolute;
-  border-radius: 999px;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
   border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
   opacity: 0;
 }
 
 .logo-splash-ring-outer {
-  inset: 4%;
+  width: 92%;
+  height: auto;
   animation: logo-splash-ring-in 0.9s var(--ease-out) 0.15s forwards;
 }
 
 .logo-splash-ring-inner {
-  inset: 18%;
+  width: 64%;
+  height: auto;
   animation: logo-splash-ring-in 0.9s var(--ease-out) 0.28s forwards;
 }
 
 .logo-splash-mark {
   position: relative;
   z-index: 2;
-  width: min(88vw, 24rem);
+  width: min(78vw, 20rem);
   height: auto;
+  max-width: 100%;
+  aspect-ratio: 640 / 476;
+  object-fit: contain;
+  object-position: center;
   opacity: 0;
   transform: scale(0.88);
   animation: logo-splash-mark-in 0.85s var(--ease-out) 0.35s forwards;
