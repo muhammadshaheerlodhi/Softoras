@@ -72,32 +72,52 @@ function useElementWidth(ref: { current: HTMLElement | null }) {
   return width
 }
 
+/**
+ * Hanger SVG in a 200×72 viewBox (fightforwardmsp-style).
+ * Nearly-closed hook loop centered on HANGER_HOOK_SEAT_Y so the rod
+ * passes through the loop; triangle body + stem hang below.
+ */
+const HANGER_VB_H = 72
+/** ViewBox Y of the rod center inside the hook loop. */
+const HANGER_HOOK_SEAT_Y = 12
+
 function HangerGlyph({ width, height }: { width: number; height: number }) {
   return (
     <svg
       className="services-rail-hanger"
       width={width}
       height={height}
-      viewBox="0 0 200 62"
+      viewBox={`0 0 200 ${HANGER_VB_H}`}
       preserveAspectRatio="none"
       aria-hidden
       focusable="false"
     >
+      {/*
+        Nearly-closed hook loop: apex ~y=4, seat center y=12, neck join y=22.
+        Rod (~0.42rem) sits inside this loop.
+      */}
       <path
         className="services-rail-hanger-wire"
-        d="M100 30 L100 20 C100 14 108 12 108 6 C108 1 103 -2 99 -1 C95 0 93 3 93 6"
+        d="M100 22 C108 22 114 18 114 12 C114 5.5 108 3 100 3 C92 3 86 5.5 86 12 C86 16 88.5 19.5 93 21"
         fill="none"
-        strokeWidth="3.2"
+        strokeWidth="3.1"
         strokeLinecap="round"
       />
       <path
         className="services-rail-hanger-wire"
-        d="M100 30 L28 52 C22 54 22 58 28 58 L172 58 C178 58 178 54 172 52 Z"
+        d="M100 22 L100 34"
         fill="none"
-        strokeWidth="3.4"
+        strokeWidth="3.1"
+        strokeLinecap="round"
+      />
+      <path
+        className="services-rail-hanger-wire"
+        d="M100 34 L28 60 C22 62 22 66 28 66 L172 66 C178 66 178 62 172 60 Z"
+        fill="none"
+        strokeWidth="3.3"
         strokeLinejoin="round"
       />
-      <path className="services-rail-hanger-stem" d="M100 58 L100 62" strokeWidth="3" />
+      <path className="services-rail-hanger-stem" d="M100 66 L100 72" strokeWidth="3" />
     </svg>
   )
 }
@@ -165,10 +185,13 @@ export default function HangingServices({ services }: HangingServicesProps) {
     // Center the visible hanger span; keep END_PAD as overflow room when a card flattens.
     const offset = Math.max(0, (usable - hangSpan) / 2)
     const centers = services.map((_, index) => offset + cardW / 2 + index * slot)
+    // Rod center aligns with hook-seat Y in the hanger viewBox (items start at top: 0).
+    const hookSeatY = (HANGER_HOOK_SEAT_Y / HANGER_VB_H) * hangerH
     return {
       cardH,
       cardW,
       hangerH,
+      hookSeatY,
       slot,
       trackW,
       hangSpan,
@@ -407,6 +430,8 @@ export default function HangingServices({ services }: HangingServicesProps) {
             className="services-rail-pole"
             aria-hidden
             style={{
+              // Pole box is 1rem tall with the bar centered → top = seat − 0.5rem.
+              top: `calc(${metrics.hookSeatY}px - 0.5rem)`,
               left: Math.max(0, metrics.offset - 10),
               width: metrics.hangSpan + 20,
               right: 'auto',

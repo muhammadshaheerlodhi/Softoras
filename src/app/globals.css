@@ -3831,6 +3831,7 @@ html.dark .logo-splash-mark {
 
 .services-rail-pole {
   position: absolute;
+  /* top set inline from hanger hook-seat so the bar sits inside each hook */
   top: 0.85rem;
   left: 0.4rem;
   right: 0.4rem;
@@ -3896,7 +3897,7 @@ html.dark .logo-splash-mark {
 
 .services-rail-item {
   position: absolute;
-  top: 0.15rem;
+  top: 0;
   left: 0;
   outline: none;
   transform-origin: 50% 0;
@@ -3913,7 +3914,7 @@ html.dark .logo-splash-mark {
   display: flex;
   flex-direction: column;
   align-items: center;
-  transform-origin: 50% 8px;
+  transform-origin: 50% 14px;
   will-change: transform;
 }
 
@@ -3921,7 +3922,7 @@ html.dark .logo-splash-mark {
   position: relative;
   z-index: 3;
   display: flex;
-  align-items: flex-end;
+  align-items: flex-start;
   justify-content: center;
   width: 100%;
   margin-bottom: -0.15rem;
