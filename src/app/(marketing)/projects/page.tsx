@@ -1,6 +1,5 @@
-import Link from 'next/link'
 import { clientProjects } from '@/content/projects'
-import { ERP_PATH } from '@/content/site'
+import { ERP_URL } from '@/content/site'
 import SectionHeader from '@/components/ui/section-header'
 import ProjectCard from '@/components/ui/project-card'
 
@@ -25,9 +24,14 @@ export default function ProjectsPage() {
         </div>
         <p className="mt-10 text-sm text-[var(--muted)]">
           Looking for Softoras ERP?{' '}
-          <Link href={ERP_PATH} className="font-semibold text-[var(--accent)]">
+          <a
+            href={ERP_URL}
+            target="_blank"
+            rel="noopener"
+            className="font-semibold text-[var(--accent)]"
+          >
             Explore Softoras ERP →
-          </Link>
+          </a>
         </p>
       </div>
     </div>
