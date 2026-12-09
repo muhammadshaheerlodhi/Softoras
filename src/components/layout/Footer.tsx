@@ -49,6 +49,8 @@ export default function Footer() {
             <li><Link href="/about">About</Link></li>
             <li><Link href="/contact">Contact</Link></li>
             <li><Link href="/services">Services</Link></li>
+            <li><Link href="/privacy">Privacy Policy</Link></li>
+            <li><Link href="/terms">Terms of Use</Link></li>
           </ul>
         </div>
 
@@ -70,6 +72,11 @@ export default function Footer() {
         <div className="site-footer-legal">
           <p suppressHydrationWarning>© {new Date().getFullYear()} AAM IT Consulting LLC. All rights reserved.</p>
           <p className="site-footer-collab">Softoras In Collaboration with AAM IT Consulting</p>
+          <p className="site-footer-legal-links">
+            <Link href="/privacy">Privacy Policy</Link>
+            <span aria-hidden="true"> · </span>
+            <Link href="/terms">Terms of Use</Link>
+          </p>
         </div>
         <Link href="/contact" className="footer-cta-link">
           Start a Project →
