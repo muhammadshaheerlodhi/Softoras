@@ -36,7 +36,7 @@ export default function LegalDoc({
           <h1 className="h2 mt-3">{title}</h1>
           <p className="section-desc mx-auto mt-4">{summary}</p>
           <p className="legal-doc-meta mt-4">
-            Softoras in collaboration with AAM IT Consulting · Effective {effectiveDate}
+            Softoras in collaboration with AAM IT Consulting LLC · Effective {effectiveDate}
           </p>
         </div>
 

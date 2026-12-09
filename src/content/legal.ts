@@ -7,7 +7,7 @@ export const privacySections: LegalSection[] = [
     id: 'who-we-are',
     title: 'Who we are',
     paragraphs: [
-      'Softoras (“Softoras,” “we,” “us,” or “our”) provides software products, SaaS platforms, websites, automation, CRM systems, cloud infrastructure, and related professional services. Softoras operates in collaboration with AAM IT Consulting.',
+      'Softoras (“Softoras,” “we,” “us,” or “our”) provides software products, SaaS platforms, websites, automation, CRM systems, cloud infrastructure, and related professional services. Softoras operates in collaboration with AAM IT Consulting LLC.',
       'This Privacy Policy explains how we collect, use, share, and protect information when you visit softoras.com, use Softoras products or services, or contact us. It applies to Softoras website visitors, prospective clients, and users of Softoras-managed services unless a separate written agreement says otherwise.',
     ],
   },
@@ -45,7 +45,7 @@ export const privacySections: LegalSection[] = [
       'We do not sell personal information. We may share information with:',
     ],
     bullets: [
-      'AAM IT Consulting and Softoras team members who need it to deliver services.',
+      'AAM IT Consulting LLC and Softoras team members who need it to deliver services.',
       'Service providers such as hosting, email, analytics, CRM, payment, and cloud vendors under confidentiality and data-processing terms.',
       'Professional advisors (legal, accounting) when reasonably required.',
       'Authorities or counterparties when required by law, court order, or to protect rights, safety, and security.',
@@ -71,7 +71,7 @@ export const privacySections: LegalSection[] = [
     id: 'international',
     title: 'International operations',
     paragraphs: [
-      'Softoras and AAM IT Consulting work across the United States, the United Arab Emirates, and Pakistan. Information may be processed in these or other countries where our team or providers operate. Where required, we use appropriate safeguards for cross-border transfers.',
+      'Softoras and AAM IT Consulting LLC work across the United States, the United Arab Emirates, and Pakistan. Information may be processed in these or other countries where our team or providers operate. Where required, we use appropriate safeguards for cross-border transfers.',
     ],
   },
   {
@@ -103,7 +103,7 @@ export const termsSections: LegalSection[] = [
     id: 'agreement',
     title: 'Agreement to these terms',
     paragraphs: [
-      'These Terms of Use (“Terms”) govern your access to Softoras websites, products, SaaS offerings, and related services (collectively, the “Services”). Softoras provides the Services in collaboration with AAM IT Consulting.',
+      'These Terms of Use (“Terms”) govern your access to Softoras websites, products, SaaS offerings, and related services (collectively, the “Services”). Softoras provides the Services in collaboration with AAM IT Consulting LLC.',
       'By accessing softoras.com, creating an account, starting a subscription, or engaging Softoras for services, you agree to these Terms and our Privacy Policy. If you use the Services on behalf of a company, you represent that you have authority to bind that company.',
     ],
   },
@@ -152,7 +152,7 @@ export const termsSections: LegalSection[] = [
     id: 'client-content',
     title: 'Your content and data',
     paragraphs: [
-      'You retain ownership of content, data, and materials you provide to Softoras (“Client Materials”). You grant Softoras and AAM IT Consulting a limited license to host, process, and use Client Materials solely to provide the Services.',
+      'You retain ownership of content, data, and materials you provide to Softoras (“Client Materials”). You grant Softoras and AAM IT Consulting LLC a limited license to host, process, and use Client Materials solely to provide the Services.',
       'You represent that you have the rights needed to provide Client Materials and that their use in the Services will not violate law or third-party rights. You are responsible for backups of Client Materials unless an Order includes managed backup obligations.',
     ],
   },
@@ -160,7 +160,7 @@ export const termsSections: LegalSection[] = [
     id: 'ip',
     title: 'Intellectual property',
     paragraphs: [
-      'Softoras, AAM IT Consulting, and their licensors own the Softoras brand, websites, product software, templates, documentation, and underlying platform technology, including all related intellectual property rights. These Terms do not transfer ownership of Softoras IP to you.',
+      'Softoras, AAM IT Consulting LLC, and their licensors own the Softoras brand, websites, product software, templates, documentation, and underlying platform technology, including all related intellectual property rights. These Terms do not transfer ownership of Softoras IP to you.',
       'For custom deliverables created specifically for you under an Order, ownership and license terms in that Order control. If an Order is silent, Softoras grants you a non-exclusive, non-transferable license to use the deliverables for your internal business purposes, while Softoras retains ownership of pre-existing tools, frameworks, libraries, and know-how.',
       'Feedback you share may be used by Softoras to improve products and services without obligation to you.',
     ],
@@ -183,22 +183,22 @@ export const termsSections: LegalSection[] = [
     id: 'warranties',
     title: 'Disclaimers',
     paragraphs: [
-      'Except as expressly stated in an Order, the Services are provided “as is” and “as available.” Softoras and AAM IT Consulting disclaim all warranties not required by law, including implied warranties of merchantability, fitness for a particular purpose, and non-infringement. We do not warrant that the Services will be uninterrupted or error-free.',
+      'Except as expressly stated in an Order, the Services are provided “as is” and “as available.” Softoras and AAM IT Consulting LLC disclaim all warranties not required by law, including implied warranties of merchantability, fitness for a particular purpose, and non-infringement. We do not warrant that the Services will be uninterrupted or error-free.',
     ],
   },
   {
     id: 'liability',
     title: 'Limitation of liability',
     paragraphs: [
-      'To the fullest extent permitted by law, Softoras and AAM IT Consulting will not be liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or for lost profits, revenue, goodwill, or data, even if advised of the possibility of such damages.',
-      'Except for liability that cannot be limited by law (such as fraud or willful misconduct), the total aggregate liability of Softoras and AAM IT Consulting arising out of or related to the Services will not exceed the fees you paid to Softoras for the Services giving rise to the claim during the twelve (12) months before the event.',
+      'To the fullest extent permitted by law, Softoras and AAM IT Consulting LLC will not be liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or for lost profits, revenue, goodwill, or data, even if advised of the possibility of such damages.',
+      'Except for liability that cannot be limited by law (such as fraud or willful misconduct), the total aggregate liability of Softoras and AAM IT Consulting LLC arising out of or related to the Services will not exceed the fees you paid to Softoras for the Services giving rise to the claim during the twelve (12) months before the event.',
     ],
   },
   {
     id: 'indemnity',
     title: 'Indemnity',
     paragraphs: [
-      'You will defend and indemnify Softoras and AAM IT Consulting against claims arising from your misuse of the Services, your Client Materials, or your breach of these Terms, except to the extent caused by Softoras’ willful misconduct.',
+      'You will defend and indemnify Softoras and AAM IT Consulting LLC against claims arising from your misuse of the Services, your Client Materials, or your breach of these Terms, except to the extent caused by Softoras’ willful misconduct.',
     ],
   },
   {
