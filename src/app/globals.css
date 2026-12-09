@@ -1595,6 +1595,20 @@ html.dark .process-row {
   color: var(--ink);
 }
 
+.site-footer-legal-links {
+  margin-top: 0.35rem;
+  font-size: 0.78rem;
+}
+
+.site-footer-legal-links a {
+  color: color-mix(in srgb, var(--ink) 72%, transparent);
+  transition: color 160ms ease;
+}
+
+.site-footer-legal-links a:hover {
+  color: var(--accent);
+}
+
 .footer-cta-link {
   font-size: 0.875rem;
   font-weight: 650;
@@ -4120,4 +4134,76 @@ html.dark .services-rail-glow {
   .services-rail-turn {
     transition: none !important;
   }
+}
+
+/* Legal documents (Privacy / Terms) */
+.legal-doc {
+  max-width: 48rem;
+}
+
+.legal-doc-intro {
+  margin-bottom: 2.5rem;
+}
+
+.legal-doc-meta {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.legal-doc-body {
+  display: grid;
+  gap: 1.75rem;
+}
+
+.legal-doc-section {
+  padding-top: 0.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.legal-doc-heading {
+  margin-top: 1.25rem;
+  font-size: 1.05rem;
+  font-weight: 750;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.legal-doc-copy {
+  margin-top: 0.75rem;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.legal-doc-copy a,
+.legal-doc-list a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.legal-doc-copy a:hover,
+.legal-doc-list a:hover {
+  opacity: 0.85;
+}
+
+.legal-doc-list {
+  margin: 0.75rem 0 0;
+  padding-left: 1.15rem;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.legal-doc-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
 }
